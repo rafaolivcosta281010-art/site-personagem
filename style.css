@@ -185,13 +185,22 @@ section{
 
 @media  (max-width: 768px){
     #conteudo, .container-princpal{
-        flex-direction: column;
+        display:flex;
+        flex-direction: row;
         width: 100%;
+        flex-wrap: wrap;
         padding: 10px;
         gap: 5px;
+        align-items: center;
     }
     #logo{
         width: 100%;
+        height: auto;
+
+        
+    }
+    article{
+        width:80%;
         height: auto;
     }
     }
